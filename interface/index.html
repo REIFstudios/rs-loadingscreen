@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rs-loading</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- BACKGROUND OVERLAY -->
+    <div class="background-overlay"></div>
+
+    <!-- MAIN CONTAINER -->
+    <div class="main-container">
+
+        <!-- CHARACTER IMAGE -->
+        <img src="assets/Characters.png" class="character-img">
+
+        <!-- RIGHT SIDE CONTENT -->
+        <div class="content-right">
+            <!-- SERVER LOGO -->
+            <img src="assets/Logo.png" class="logo">
+
+            <!-- SERVER NAME / SUBTITLE -->
+            <span class="server-eyebrow">SERVER NAME</span>
+            <span class="loading-subtitle">QUALITY ACTIVE</span>
+
+            <!-- DESCRIPTION -->
+            <span class="description-text">
+                This is an example loading screen. The server is preparing the environment 
+                and initializing all necessary systems for a smooth experience.
+            </span>
+
+            <!-- SOCIAL LINKS -->
+            <div class="social-section">
+                <span class="social-header">FOLLOW OUR SOCIALS</span>
+
+                <div class="social-buttons">
+                    <div class="btn-container">
+                        <div class="btn-content">
+                            <img class="social-icon" src="assets/Instagram.svg">
+                            <span class="handle-text">@rs-loading</span>
+                        </div>
+                    </div>
+
+                    <div class="btn-container">
+                        <div class="btn-content">
+                            <img class="social-icon" src="assets/TikTok.svg">
+                            <span class="handle-text">@rs-loading</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAKE LOADING INDICATOR -->
+    <div class="fake-loading-wrapper" id="fake-loading-wrapper">
+        <div class="loading-spinner"></div>
+        <div class="fake-loading" id="fake-loading-text">Loading</div>
+    </div>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
