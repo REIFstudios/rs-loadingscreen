@@ -14,25 +14,26 @@
     <!-- MAIN CONTAINER -->
     <div class="main-container">
 
-        <!-- CHARACTER IMAGE -->
-        <img src="assets/Characters.png" class="character-img">
+        <!-- CHARACTER IMAGES (ROTATION) -->
+        <div class="character-wrapper">
+            <img src="assets/Characters.png" class="character-img active">
+            <!-- <img src="assets/Characters2.png" class="character-img"> -->
+            <img src="assets/Characters3.png" class="character-img">
+            <img src="assets/Characters4.png" class="character-img">
+        </div>
 
         <!-- RIGHT SIDE CONTENT -->
         <div class="content-right">
-            <!-- SERVER LOGO -->
             <img src="assets/Logo.png" class="logo">
 
-            <!-- SERVER NAME / SUBTITLE -->
             <span class="server-eyebrow">SERVER NAME</span>
             <span class="loading-subtitle">QUALITY ACTIVE</span>
 
-            <!-- DESCRIPTION -->
             <span class="description-text">
                 This is an example loading screen. The server is preparing the environment 
                 and initializing all necessary systems for a smooth experience.
             </span>
 
-            <!-- SOCIAL LINKS -->
             <div class="social-section">
                 <span class="social-header">FOLLOW OUR SOCIALS</span>
 
@@ -55,13 +56,26 @@
         </div>
     </div>
 
-    <!-- FAKE LOADING INDICATOR -->
+    <!-- FAKE LOADING -->
     <div class="fake-loading-wrapper" id="fake-loading-wrapper">
         <div class="loading-spinner"></div>
         <div class="fake-loading" id="fake-loading-text">Loading</div>
     </div>
 
-    <!-- SCRIPT -->
+    <!-- AUDIO UNLOCK (hidden but required for RedM audio stability) -->
+    <button id="audio-unlock" style="display:none;"></button>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio
+        id="bg-music"
+        preload="auto"
+        loop
+        playsinline
+        crossorigin="anonymous"
+    >
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
     <script src="script.js"></script>
 </body>
 </html>

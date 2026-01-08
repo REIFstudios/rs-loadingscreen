@@ -31,7 +31,8 @@ files {
     'interface/assets/*.png',
     'interface/assets/*.svg',
     'interface/fonts/*.otf',
-    'interface/fonts/*.ttf'
+    'interface/fonts/*.ttf',
+    'interface/assets/music.mp3'
 }
 
 lua54 'yes'
